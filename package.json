@@ -1,0 +1,9 @@
+{
+  "name": "meik-blank-static-site",
+  "version": "13.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static site ready",
+    "vercel-build": "echo Static site ready"
+  }
+}
